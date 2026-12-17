@@ -1,17 +1,21 @@
-Αυτή η ενότητα υλοποιεί ένα παιχνίδι Scrabble στα ελληνικά.
-    Classes:
-    - SakClass: Διαχειρίζεται την τσάντα με τα γράμματα.
-    - Player: Βασική κλάση για έναν παίκτη.
-    - Human: Κληρονομεί από τον παίκτη, που αντιπροσωπεύει έναν άνθρωπο παίκτη.
-    - Computer: Κληρονομεί από το Player, που αντιπροσωπεύει ένα πρόγραμμα υπολογιστή.
-    - Game: Διαχειρίζεται τη συνολική ροή και τις αλληλεπιδράσεις του παιχνιδιού.
 
- Κάθε κατηγορία και μέθοδος έχει σχεδιαστεί για να χειρίζεται διαφορετικές πτυχές του 
- παιχνιδιού,όπως σχεδίαση γραμμάτων, παιχνίδι λέξεων, υπολογισμός βαθμολογιών και διαχείριση
- την κατάσταση του παιχνιδιού.
+Greek Scrabble Game
 
- Το παιχνίδι μπορεί να ξεκινήσει δημιουργώντας μια παρουσία της κλάσης Παιχνίδi και καλώντας 
- τη μέθοδος start_game του.  
- Example: 
-        game = Game("Player1", 'greek7.txt')
-        game.start_game()
+This module implements a terminal-based Scrabble game in Greek using Python and 
+object-oriented programming. Each class and method handles a different part of the game,
+including drawing tiles, playing words, calculating scores, and managing the overall game state.
+
+Classes
+
+• SakClass: Manages the bag of letter tiles.
+• Player: Base class representing a player.
+• Human: Inherits from Player and represents a human player.
+• Computer: Inherits from Player and represents a computer opponent.
+• Game: Manages the overall flow and interactions of the game.
+
+Features
+
+• Tile drawing, letter swapping, and score tracking
+• Word validation against a UTF-8 Greek dictionary (greek7.txt) loaded into a set
+• Computer opponent that evaluates letter permutations with itertools.permutations 
+  to play the highest-scoring valid word
